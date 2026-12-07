@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-06T22:50:27.127Z",
+  "generatedAt": "2026-12-07T01:18:29.286Z",
   "teams": [
     {
       "team": "LAR",
       "filename": "LAR.json",
-      "bytes": 6878,
+      "bytes": 6879,
       "warnings": 2
     },
     {
@@ -18,19 +18,19 @@
     {
       "team": "DEN",
       "filename": "DEN.json",
-      "bytes": 6224,
+      "bytes": 6308,
       "warnings": 2
     },
     {
       "team": "DAL",
       "filename": "DAL.json",
-      "bytes": 6274,
+      "bytes": 6278,
       "warnings": 2
     },
     {
       "team": "LAC",
       "filename": "LAC.json",
-      "bytes": 6450,
+      "bytes": 6452,
       "warnings": 2
     },
     {
