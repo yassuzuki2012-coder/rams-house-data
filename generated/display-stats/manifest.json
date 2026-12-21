@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-21T01:31:53.621Z",
+  "generatedAt": "2026-12-21T07:51:58.523Z",
   "teams": [
     {
       "team": "BUF",
@@ -36,7 +36,7 @@
     {
       "team": "CIN",
       "filename": "CIN.json",
-      "bytes": 6333,
+      "bytes": 6334,
       "warnings": 2
     },
     {
@@ -126,13 +126,13 @@
     {
       "team": "CHI",
       "filename": "CHI.json",
-      "bytes": 6468,
+      "bytes": 6469,
       "warnings": 2
     },
     {
       "team": "DET",
       "filename": "DET.json",
-      "bytes": 6302,
+      "bytes": 6311,
       "warnings": 2
     },
     {
