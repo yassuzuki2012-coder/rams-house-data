@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-20T23:26:08.279Z",
+  "generatedAt": "2026-12-21T01:31:53.621Z",
   "teams": [
     {
       "team": "BUF",
@@ -12,7 +12,7 @@
     {
       "team": "MIA",
       "filename": "MIA.json",
-      "bytes": 7159,
+      "bytes": 7158,
       "warnings": 2
     },
     {
@@ -24,13 +24,13 @@
     {
       "team": "NYJ",
       "filename": "NYJ.json",
-      "bytes": 6382,
+      "bytes": 6485,
       "warnings": 2
     },
     {
       "team": "BAL",
       "filename": "BAL.json",
-      "bytes": 6983,
+      "bytes": 6985,
       "warnings": 2
     },
     {
@@ -54,7 +54,7 @@
     {
       "team": "HOU",
       "filename": "HOU.json",
-      "bytes": 6407,
+      "bytes": 6406,
       "warnings": 2
     },
     {
@@ -78,7 +78,7 @@
     {
       "team": "DEN",
       "filename": "DEN.json",
-      "bytes": 6295,
+      "bytes": 6309,
       "warnings": 2
     },
     {
@@ -90,7 +90,7 @@
     {
       "team": "LV",
       "filename": "LV.json",
-      "bytes": 6422,
+      "bytes": 6427,
       "warnings": 2
     },
     {
@@ -102,7 +102,7 @@
     {
       "team": "DAL",
       "filename": "DAL.json",
-      "bytes": 6377,
+      "bytes": 6373,
       "warnings": 2
     },
     {
@@ -162,7 +162,7 @@
     {
       "team": "NO",
       "filename": "NO.json",
-      "bytes": 6465,
+      "bytes": 6466,
       "warnings": 2
     },
     {
@@ -180,7 +180,7 @@
     {
       "team": "LAR",
       "filename": "LAR.json",
-      "bytes": 6963,
+      "bytes": 6960,
       "warnings": 2
     },
     {
