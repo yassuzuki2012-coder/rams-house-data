@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-24T14:55:53.047Z",
+  "generatedAt": "2026-12-25T05:42:15.740Z",
   "teams": [
     {
       "team": "BUF",
@@ -12,13 +12,13 @@
     {
       "team": "MIA",
       "filename": "MIA.json",
-      "bytes": 7158,
+      "bytes": 7159,
       "warnings": 2
     },
     {
       "team": "NE",
       "filename": "NE.json",
-      "bytes": 6502,
+      "bytes": 6503,
       "warnings": 2
     },
     {
@@ -54,7 +54,7 @@
     {
       "team": "HOU",
       "filename": "HOU.json",
-      "bytes": 6406,
+      "bytes": 6403,
       "warnings": 2
     },
     {
@@ -114,7 +114,7 @@
     {
       "team": "PHI",
       "filename": "PHI.json",
-      "bytes": 6458,
+      "bytes": 6459,
       "warnings": 2
     },
     {
@@ -138,7 +138,7 @@
     {
       "team": "GB",
       "filename": "GB.json",
-      "bytes": 6354,
+      "bytes": 6355,
       "warnings": 2
     },
     {
