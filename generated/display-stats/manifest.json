@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-28T17:56:31.295Z",
+  "generatedAt": "2026-12-29T10:44:03.084Z",
   "teams": [
     {
       "team": "BUF",
@@ -42,7 +42,7 @@
     {
       "team": "CLE",
       "filename": "CLE.json",
-      "bytes": 6499,
+      "bytes": 6500,
       "warnings": 2
     },
     {
@@ -108,7 +108,7 @@
     {
       "team": "NYG",
       "filename": "NYG.json",
-      "bytes": 6673,
+      "bytes": 6869,
       "warnings": 2
     },
     {
@@ -132,7 +132,7 @@
     {
       "team": "DET",
       "filename": "DET.json",
-      "bytes": 6316,
+      "bytes": 6320,
       "warnings": 2
     },
     {
