@@ -1,198 +1,198 @@
 {
   "schema": 1,
   "season": 2026,
-  "generatedAt": "2026-12-29T15:52:30.017Z",
+  "generatedAt": "2026-12-30T15:18:54.581Z",
   "teams": [
     {
       "team": "BUF",
       "filename": "BUF.json",
-      "bytes": 6323,
+      "bytes": 6325,
       "warnings": 2
     },
     {
       "team": "MIA",
       "filename": "MIA.json",
-      "bytes": 7159,
+      "bytes": 7161,
       "warnings": 2
     },
     {
       "team": "NE",
       "filename": "NE.json",
-      "bytes": 6511,
+      "bytes": 6513,
       "warnings": 2
     },
     {
       "team": "NYJ",
       "filename": "NYJ.json",
-      "bytes": 6493,
+      "bytes": 6495,
       "warnings": 2
     },
     {
       "team": "BAL",
       "filename": "BAL.json",
-      "bytes": 6451,
+      "bytes": 6453,
       "warnings": 2
     },
     {
       "team": "CIN",
       "filename": "CIN.json",
-      "bytes": 6335,
+      "bytes": 6337,
       "warnings": 2
     },
     {
       "team": "CLE",
       "filename": "CLE.json",
-      "bytes": 6500,
+      "bytes": 6502,
       "warnings": 2
     },
     {
       "team": "PIT",
       "filename": "PIT.json",
-      "bytes": 6871,
+      "bytes": 6873,
       "warnings": 2
     },
     {
       "team": "HOU",
       "filename": "HOU.json",
-      "bytes": 6403,
+      "bytes": 6405,
       "warnings": 2
     },
     {
       "team": "IND",
       "filename": "IND.json",
-      "bytes": 6409,
+      "bytes": 6411,
       "warnings": 2
     },
     {
       "team": "JAX",
       "filename": "JAX.json",
-      "bytes": 6379,
+      "bytes": 6381,
       "warnings": 2
     },
     {
       "team": "TEN",
       "filename": "TEN.json",
-      "bytes": 6388,
+      "bytes": 6390,
       "warnings": 2
     },
     {
       "team": "DEN",
       "filename": "DEN.json",
-      "bytes": 6312,
+      "bytes": 6314,
       "warnings": 2
     },
     {
       "team": "KC",
       "filename": "KC.json",
-      "bytes": 6802,
+      "bytes": 6804,
       "warnings": 2
     },
     {
       "team": "LV",
       "filename": "LV.json",
-      "bytes": 6429,
+      "bytes": 6431,
       "warnings": 2
     },
     {
       "team": "LAC",
       "filename": "LAC.json",
-      "bytes": 6466,
+      "bytes": 6468,
       "warnings": 2
     },
     {
       "team": "DAL",
       "filename": "DAL.json",
-      "bytes": 6364,
+      "bytes": 6366,
       "warnings": 2
     },
     {
       "team": "NYG",
       "filename": "NYG.json",
-      "bytes": 6869,
+      "bytes": 6871,
       "warnings": 2
     },
     {
       "team": "PHI",
       "filename": "PHI.json",
-      "bytes": 6460,
+      "bytes": 6462,
       "warnings": 2
     },
     {
       "team": "WAS",
       "filename": "WAS.json",
-      "bytes": 7026,
+      "bytes": 7028,
       "warnings": 2
     },
     {
       "team": "CHI",
       "filename": "CHI.json",
-      "bytes": 6478,
+      "bytes": 6480,
       "warnings": 2
     },
     {
       "team": "DET",
       "filename": "DET.json",
-      "bytes": 6320,
+      "bytes": 6322,
       "warnings": 2
     },
     {
       "team": "GB",
       "filename": "GB.json",
-      "bytes": 6353,
+      "bytes": 6355,
       "warnings": 2
     },
     {
       "team": "MIN",
       "filename": "MIN.json",
-      "bytes": 6631,
+      "bytes": 6633,
       "warnings": 2
     },
     {
       "team": "ATL",
       "filename": "ATL.json",
-      "bytes": 6978,
+      "bytes": 6980,
       "warnings": 2
     },
     {
       "team": "CAR",
       "filename": "CAR.json",
-      "bytes": 6376,
+      "bytes": 6378,
       "warnings": 2
     },
     {
       "team": "NO",
       "filename": "NO.json",
-      "bytes": 6468,
+      "bytes": 6470,
       "warnings": 2
     },
     {
       "team": "TB",
       "filename": "TB.json",
-      "bytes": 6456,
+      "bytes": 6458,
       "warnings": 2
     },
     {
       "team": "ARI",
       "filename": "ARI.json",
-      "bytes": 6451,
+      "bytes": 6453,
       "warnings": 2
     },
     {
       "team": "LAR",
       "filename": "LAR.json",
-      "bytes": 7043,
+      "bytes": 7045,
       "warnings": 2
     },
     {
       "team": "SF",
       "filename": "SF.json",
-      "bytes": 6471,
+      "bytes": 6473,
       "warnings": 2
     },
     {
       "team": "SEA",
       "filename": "SEA.json",
-      "bytes": 6457,
+      "bytes": 6459,
       "warnings": 2
     }
   ]
